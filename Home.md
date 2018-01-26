@@ -1,4 +1,4 @@
-# Todo lo necesario para montar [ESCORNABOT](http://escornabot.com/web/) versión DIY
+# Wiki [ESCORNABOT](http://escornabot.com/web/) versión DIY
 
 La invasión ha comenzado, fabrica, ensambla tu propio escornabot y siente la escorna-fuerza :) 
 
